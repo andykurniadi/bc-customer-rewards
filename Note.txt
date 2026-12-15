@@ -1,0 +1,18 @@
+
+https://learn.microsoft.com/en-gb/training/modules/introduction-development-process/5-exercise
+
+Lessen Note:
+
+Launch.Json importnat properties
+
+"environmentType": "Sandbox"
+"environmentName": "DEV"
+//if the account has access to multiple directory / tenant 
+"tenant": "df4d4a9d-2911-4a9d-86be-786bcf9e0fc9"
+
+
+App.json
+//get the version from BC web browser "Help & Support" Page
+"platform": "29.0.59471.0"
+"application": "29.2.59433.59544"
+
