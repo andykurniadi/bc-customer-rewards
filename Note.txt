@@ -1,9 +1,10 @@
 
+##MS Learn Source link:
 https://learn.microsoft.com/en-gb/training/modules/introduction-development-process/5-exercise
 
-Lessen Note:
+##Lessen Note:
 
-Launch.Json importnat properties
+###Launch.Json importnat properties
 
 "environmentType": "Sandbox"
 "environmentName": "DEV"
@@ -15,4 +16,14 @@ App.json
 //get the version from BC web browser "Help & Support" Page
 "platform": "29.0.59471.0"
 "application": "29.2.59433.59544"
+
+##Install codeunit :
+This codeunit provides a set of triggers that are run when 
+- the extension is installed for the first time or 
+  (change the application id in case the app ever 
+   installed earlier without install codeunit. ) 
+- when the same version is reinstalled.
+
+- On initialized company run when a new company created.
+
 
