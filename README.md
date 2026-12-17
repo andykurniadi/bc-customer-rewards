@@ -1,6 +1,9 @@
 # Customer Rewards
 
 Customer Rewards is a sample Microsoft Dynamics 365 Business Central AL extension. It tracks customer reward points, assigns reward levels based on point thresholds, and includes an assisted setup wizard.
+## Learning resource
+
+[Microsoft Learn: Introduction to the development process](https://learn.microsoft.com/en-gb/training/modules/introduction-development-process/5-exercise)
 
 ## Features
 
@@ -51,3 +54,7 @@ The assisted setup wizard asks the user to accept the terms and enter a 14-chara
 The extension adds reward points to the Customer table and uses the released sales document event to award points. The Customer Card calculates the displayed reward level from the configured minimum-point thresholds. Users can access the Reward Levels list from the Customer List.
 
 On fresh installation and company initialization, the extension sets its management codeunit, adds the default reward levels if none exist, and initializes points for customers with released sales documents.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

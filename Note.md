@@ -1,10 +1,6 @@
 
 # Business Central AL Development Notes
 
-## Learning resource
-
-[Microsoft Learn: Introduction to the development process](https://learn.microsoft.com/en-gb/training/modules/introduction-development-process/5-exercise)
-
 ## Launch configuration
 
 Important properties in `launch.json`:
